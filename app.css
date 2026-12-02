@@ -1,0 +1,107 @@
+p {
+    margin: 0;
+}
+
+body {
+    background-color: #0d1b2a;
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif
+}
+
+section {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+}
+
+div#container {
+    width: 340px;
+    height: 450px;
+    background-color: white;
+    left: 50%;
+    transform: translate(0, 40%);
+    border-radius: 10px;
+    box-sizing: border-box;
+    padding: 20px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+div#text_introd {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+div#text_introd b {
+    font-size: 28px;
+}
+
+div#text_introd p {
+    font-size: 20x;
+    color: #5d5d5d
+}
+
+div#register_forms {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+div.register-inputclass {
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+div.register-inputclass input {
+    width: 95%;
+    height: 35px;
+    border-radius: 5px;
+    border: 1px solid gray;
+    padding-left: 10px;
+}
+
+div.register-inputclass p {
+    font-weight: 650;
+}
+
+div#checkbox {
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-start;
+    align-items: center;
+    box-sizing: border-box;
+    gap: 5px;
+}
+
+div#checkbox input {
+    width: 15px;
+    height: 15px;
+}
+
+div#checkbox p {
+    font-weight: 550;
+}
+
+
+div#accept_button {
+
+}
+
+div#accept_button button {
+    background-color: rgb(176, 176, 176);
+    width: 100%;
+    border-radius: 5px;
+    height: 40px;
+
+    font-size: 16px;
+    color: white;
+    font-weight: 500;
+    border: 0;
+    cursor: pointer;
+}
