@@ -14,26 +14,33 @@
                 <p>Crează-ți contul de student</p>
             </div>
             <div id="register_forms">
-                <div class="register-inputclass" id="reg_email">
+                <div class="register-inputclass">
                     <p>Email</p>
-                    <input class="register-text" type="text">                  
+                    <input id="register-email" class="input_forjs" type="text">
+                    <p id="errormes_email" class="error-text"></p>                  
                 </div>
-                <div class="register-inputclass" id="reg_password">
+                <div class="register-inputclass">
                     <p>Parola</p>
-                    <input class="register-text" type="text">
+                    <input id="register-password" class="input_forjs" type="password">
+                    <p id="errormes_password" class="error-text">Parola trebuie să aibă cel puțin 8 caractere</p>
                 </div>
-                <div class="register-inputclass" id="reg_conf_password">
+                <div class="register-inputclass">
                     <p>Repetă parola</p>
-                    <input class="register-text" type="text">
+                    <input id="register-conf_passw" class="input_forjs" type="password">
+                    <p id="errormes_conf-passw" class="error-text"></p>
                 </div>
-                <div id="checkbox">
-                    <input class="terms-checkbox" type="checkbox">
-                    <p>Sunt de acord cu regulile</p>
-                </div>
+            </div>
+            <div id="checkbox">
+                <input id="terms-checkbox" type="checkbox">
+                <p>Sunt de acord cu regulile</p>
             </div>
             <div id="accept_button">
-                <button>Creaază contul</button>
+                <button id="butonas">Creaază contul</button>
             </div>
+        </div>
+        <div id="cont_creat">
+            <h1>🚀 Cont creat!</h1>
+            <p id="confirm_account"></p>
         </div>
     </section>
 

@@ -17,10 +17,10 @@ section {
 
 div#container {
     width: 340px;
-    height: 450px;
+    height: 500px;
     background-color: white;
     left: 50%;
-    transform: translate(0, 40%);
+    transform: translate(0, 30%);
     border-radius: 10px;
     box-sizing: border-box;
     padding: 20px;
@@ -28,6 +28,7 @@ div#container {
     display: flex;
     flex-direction: column;
     justify-content: space-between;
+    
 }
 
 div#text_introd {
@@ -56,18 +57,27 @@ div.register-inputclass {
     display: flex;
     flex-direction: column;
     gap: 5px;
+
 }
 
 div.register-inputclass input {
     width: 95%;
     height: 35px;
     border-radius: 5px;
-    border: 1px solid gray;
     padding-left: 10px;
 }
 
 div.register-inputclass p {
     font-weight: 650;
+}
+
+p.error-text {
+    font-size: 12px;
+}
+
+p#errormes_password {
+    display: none;
+    color: red;
 }
 
 div#checkbox {
@@ -104,4 +114,23 @@ div#accept_button button {
     font-weight: 500;
     border: 0;
     cursor: pointer;
+}
+
+div#cont_creat {
+    display: none;
+    left: 50%;
+    transform: translate(0, 140%);
+    border-radius: 10px;
+    box-sizing: border-box;
+    padding: 20px;
+
+    width: 340px;
+    height: 180px;
+    background-color: whitesmoke;
+    flex-direction: column;
+    align-items: center;
+}
+
+div#cont_creat p {
+    text-align: center;
 }
